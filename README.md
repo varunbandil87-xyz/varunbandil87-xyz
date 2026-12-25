@@ -1,3 +1,5 @@
+[![Varun Bandil — Java Programmer. An armored guardian beneath a glowing blue energy ring.](./banner.jpg)](https://varun-bandil-dev.sunnycornbread16.chatgpt.site)
+
 <p align="center"><strong>🛡️ Suit up. Code hard. Debug smarter. Whatever it takes.</strong></p>
 
 <p align="center">⚡ Java Programmer | B.Tech CSE @ Amity University | DSA in Java | Exploring AI & Machine Learning | Building projects, solving problems, leveling up. 🚀</p>
